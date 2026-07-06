@@ -1,0 +1,6 @@
+{
+  "name": "Abhay Kushwaha - 3D Portfolio",
+  "description": "An ultra-premium award-winning 3D portfolio website featuring WebGL interactive scenes, floating glassmorphism UI, crisp sunlight-readable white aesthetic, and an interactive AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
